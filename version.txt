@@ -1,2 +1,2 @@
-2.1.10-1
-gl-be3600-screen-cn_2.1.10-1_all.ipk
+2.1.11-1
+gl-be3600-screen-cn_2.1.11-1_all.ipk
