@@ -1,12 +1,12 @@
 # GL-BE3600 梓墨中文屏
 
-维护者 **梓墨** · 当前版本 **2.1.19-1**
+维护者 **梓墨** · 当前版本 **2.1.20-1**
 
 仅适用于带原厂触屏服务且支持 OPKG 的 GL.iNet GL-BE3600。请勿将文件名中的 all 理解为支持所有路由器。五款主题均已包含在同一 IPK 中。
 
-**[下载单个 IPK](https://github.com/zimoadmin/gl-be3600-screen-cn/releases/download/v2.1.19/gl-be3600-screen-cn_2.1.19-1_all.ipk)** · [更新说明](https://github.com/zimoadmin/gl-be3600-screen-cn/releases/tag/v2.1.19)
+**[下载单个 IPK](https://github.com/zimoadmin/gl-be3600-screen-cn/releases/download/v2.1.20/gl-be3600-screen-cn_2.1.20-1_all.ipk)** · [更新说明](https://github.com/zimoadmin/gl-be3600-screen-cn/releases/tag/v2.1.20)
 
-SHA-256 `5c426bb6fa7a4aa0eb84637773a2b35b07fa34aba4eb17331fcce9d509ca4908`
+SHA-256 `0df8c9fd7020fc5203a6644a353c30c8962b2933e0cc487543cb189c80520fdb`
 
 ## 安装与卸载
 
@@ -15,7 +15,7 @@ SHA-256 `5c426bb6fa7a4aa0eb84637773a2b35b07fa34aba4eb17331fcce9d509ca4908`
 将 IPK 上传到路由器的 `/tmp`，通过 SSH 执行
 
 ```sh
-opkg install /tmp/gl-be3600-screen-cn_2.1.19-1_all.ipk
+opkg install /tmp/gl-be3600-screen-cn_2.1.20-1_all.ipk
 ```
 
 安装后中文屏会自动启动。卸载时执行 `opkg remove gl-be3600-screen-cn`，由原厂服务接管屏幕。
@@ -30,4 +30,4 @@ opkg install /tmp/gl-be3600-screen-cn_2.1.19-1_all.ipk
 - 更新清单可从 GitHub API、Raw 和五条镜像获取。安装包提供 Releases 和版本标签两种路径。
 - 失败时可通过 SSH 查看 `cat /tmp/skyris_update_routes.log`。旧客户端仍可读取 `version.txt`。
 
-[旧版安装与使用说明](https://github.com/zimoadmin/gl-be3600-screen-cn/blob/c96343a69c2da7c8d49960cb95bf3c05d3c5f864/README.md)
+[旧版安装与使用说明](https://github.com/zimoadmin/gl-be3600-screen-cn/blob/2879d9704cd38bd1566a8a1faf16fa31bf8f8d8f/README.md)
